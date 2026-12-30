@@ -1,0 +1,12 @@
+# secrets and local files: NEVER commit these
+config.json
+tmp_*
+# compiled programs
+*.exe
+*.o
+/rightly
+/tests
+/portal
+
+# website tooling (recreated by npm install)
+web/node_modules

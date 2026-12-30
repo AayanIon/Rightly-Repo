@@ -1,0 +1,110 @@
+[
+ {
+  "name": "National Consumer Helpline (NCH)",
+  "type": "Government helpline (free)",
+  "areas": "Pre-litigation complaint help for any consumer problem",
+  "city": "India (nationwide)",
+  "contact": "Toll-free 1915",
+  "website": "https://consumerhelpline.gov.in",
+  "keywords": [
+   "consumer",
+   "refund",
+   "helpline",
+   "complaint",
+   "free",
+   "1915",
+   "online"
+  ],
+  "notes": "Real service. Please verify the number and website before relying on them."
+ },
+ {
+  "name": "e-Jagriti (online complaint filing)",
+  "type": "Government portal",
+  "areas": "File a consumer complaint, upload documents, pay the fee and track the case online",
+  "city": "India (nationwide)",
+  "contact": "",
+  "website": "https://e-jagriti.gov.in",
+  "keywords": [
+   "file",
+   "complaint",
+   "commission",
+   "portal",
+   "fee",
+   "online",
+   "e-jagriti",
+   "edaakhil"
+  ],
+  "notes": "Replaced e-Daakhil on 1 Jan 2025. Verify the website before using it."
+ },
+ {
+  "name": "NALSA - National Legal Services Authority",
+  "type": "Government legal aid body",
+  "areas": "Free legal services for eligible people",
+  "city": "India (nationwide)",
+  "contact": "Helpline 15100",
+  "website": "https://nalsa.gov.in",
+  "keywords": [
+   "free",
+   "legal aid",
+   "afford",
+   "lawyer",
+   "help"
+  ],
+  "notes": "Real organization. Please verify the number and eligibility on the official website."
+ },
+ {
+  "name": "National Cyber Crime Reporting Portal",
+  "type": "Government portal and helpline",
+  "areas": "Report online financial fraud quickly",
+  "city": "India (nationwide)",
+  "contact": "Helpline 1930",
+  "website": "https://cybercrime.gov.in",
+  "keywords": [
+   "fraud",
+   "scam",
+   "upi",
+   "cyber",
+   "payment",
+   "online",
+   "hacked"
+  ],
+  "notes": "Real service, but not verified in this project. Check the helpline number before relying on it."
+ },
+  {
+  "name": "Bengaluru Urban District Consumer Disputes Redressal Commission",
+  "type": "Consumer Commission",
+  "areas": "Help desk for filing and case status (Cauvery Bhavan, 8th Floor, BWSSB Wing, K.G. Road)",
+  "city": "Bengaluru - 560009",
+  "contact": "+91 80 2221 1137 (Email: bngdcf-ka@nic.in | State Helpline: 1800-425-9339)",
+  "website": "https://e-jagriti.gov.in",
+  "keywords": [
+   "commission",
+   "district",
+   "bengaluru",
+   "bangalore",
+   "file",
+   "complaint",
+   "case",
+   "consumer"
+  ],
+  "notes": "Principal District Commission for Bengaluru Urban (cases up to Rs 50 lakh). 1st–4th Additional Commissions sit at BMTC TTMC Building, 1st Floor, B Block, Shanthinagar, Bengaluru - 560027."
+ },
+ {
+  "name": "Consumer Guidance Society of India (CGSI)",
+  "type": "Consumer NGO",
+  "areas": "Consumer awareness, complaint guidance, testing and mediation support",
+  "city": "Mumbai (India-wide guidance)",
+  "contact": "+91 22 2262 1612",
+  "website": "https://www.cgsiindia.org",
+  "keywords": [
+   "consumer",
+   "society",
+   "mediation",
+   "guidance",
+   "ngo",
+   "cgsi",
+   "help"
+  ],
+  "notes": "Verified non-profit consumer organization founded in 1966 (Block J, Azad Maidan, Mahapalika Marg, Mumbai - 400001)."
+ }
+]

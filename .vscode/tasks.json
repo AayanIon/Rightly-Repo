@@ -1,0 +1,41 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Rightly",
+      "type": "shell",
+      "windows": {
+        "command": "g++",
+        "args": ["-std=c++17", "-O1", "-D_WIN32_WINNT=0x0A00", "main.cpp", "-o", "rightly.exe", "-lws2_32"]
+      },
+      "linux": {
+        "command": "g++",
+        "args": ["-std=c++17", "-O1", "main.cpp", "-o", "rightly", "-pthread"]
+      },
+      "osx": {
+        "command": "g++",
+        "args": ["-std=c++17", "-O1", "main.cpp", "-o", "rightly", "-pthread"]
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "Build & Run Rightly Tests",
+      "type": "shell",
+      "windows": {
+        "command": "g++ -std=c++17 tests.cpp -o tests.exe; if ($?) { .\\tests.exe }"
+      },
+      "linux": {
+        "command": "g++ -std=c++17 tests.cpp -o tests && ./tests"
+      },
+      "osx": {
+        "command": "g++ -std=c++17 tests.cpp -o tests && ./tests"
+      },
+      "group": "test",
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}

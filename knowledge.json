@@ -1,0 +1,80 @@
+{
+  "cpa2019_s2_7": {
+    "title": "Consumer Protection Act, 2019, Section 2(7): who is a consumer",
+    "summary": "A consumer is a person who buys goods or avails a service for a consideration (a price paid). It excludes goods bought for resale or any commercial purpose. Goods used only to earn a livelihood by self-employment are not treated as commercial. Services obtained free of charge are not covered.",
+    "url": "https://www.indiacode.nic.in",
+    "status": "Summarised from the Act. Confirm against the official text."
+  },
+  "cpa2019_s34_territorial": {
+    "title": "Consumer Protection Act, 2019, Section 34(2): where a complaint can be filed",
+    "summary": "A complaint can usually be filed in the Commission where the complainant lives or personally works for gain, not only where the seller is located.",
+    "url": "https://www.indiacode.nic.in",
+    "status": "Summarised from the Act. Confirm against the official text."
+  },
+  "rules2021_jurisdiction": {
+    "title": "Consumer Protection (Jurisdiction of the District, State and National Commissions) Rules, 2021",
+    "summary": "Which Commission hears a case depends on the value of the goods or services PAID as consideration, not on the amount claimed. District Commission: up to Rs 50 lakh. State Commission: above Rs 50 lakh and up to Rs 2 crore. National Commission: above Rs 2 crore.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1786342",
+    "status": "Checked against the PIB press release of 30 Dec 2021 on 27 Dec 2026."
+  },
+  "rules2020_fee": {
+    "title": "Consumer Protection (Consumer Disputes Redressal Commissions) Rules, 2020, Rule 7(2) as amended on 17 Aug 2023",
+    "summary": "The filing fee depends on the value of goods or services paid: nil up to Rs 5 lakh; Rs 200 up to Rs 10 lakh; Rs 400 up to Rs 20 lakh; Rs 1,000 up to Rs 50 lakh; Rs 2,000 up to Rs 1 crore; Rs 2,500 up to Rs 2 crore; Rs 3,000 up to Rs 4 crore; Rs 4,000 up to Rs 6 crore; Rs 5,000 up to Rs 8 crore; Rs 6,000 up to Rs 10 crore; Rs 7,500 above Rs 10 crore.",
+    "url": "https://taxguru.in/corporate-law/consumer-protection-consumer-disputes-redressal-commission-amendment-rules-2023.html",
+    "status": "Checked against the G.S.R. 606(E) notification text on 27 Dec 2026."
+  },
+  "cpa2019_s69": {
+    "title": "Consumer Protection Act, 2019, Section 69: limitation period",
+    "summary": "A complaint must be filed within two years from the date the cause of action arose. A late complaint can be admitted only if the complainant satisfies the Commission that there was sufficient cause for the delay, and the reasons are recorded in writing.",
+    "url": "https://ibclaw.in/section-69-limitation-period/",
+    "status": "Checked against the text of Section 69 on 27 Dec 2026."
+  },
+  "ecomm_rules_grievance": {
+    "title": "Consumer Protection (E-Commerce) Rules, 2020, Rules 4(5) and 6(4)(b)",
+    "summary": "E-commerce entities (and marketplace sellers) must appoint a grievance officer who acknowledges a complaint within 48 hours and resolves it within one month of receipt.",
+    "url": "https://deceptive.design/laws/consumer-protection-e-commerce-rules-2020-india-rule-6-4-b/",
+    "status": "Checked on 27 Dec 2026. The rules were amended with effect from 1 Jan 2027, so recheck the current wording."
+  },
+  "nch_1915": {
+    "title": "National Consumer Helpline (NCH), toll-free 1915",
+    "summary": "A free pre-litigation service run by the Department of Consumer Affairs. You can call 1915 or use the NCH app or website to lodge a complaint, and the helpline tries to get the company to resolve it.",
+    "url": "https://consumeraffairs.nic.in",
+    "status": "Checked on 27 Dec 2026."
+  },
+  "e_jagriti": {
+    "title": "e-Jagriti portal for filing consumer complaints",
+    "summary": "Since 1 January 2025, e-Jagriti (e-jagriti.gov.in) has replaced e-Daakhil and the older systems. You can file a complaint, upload documents, pay the fee and track the case online at the National, State and District Commissions.",
+    "url": "https://e-jagriti.gov.in/",
+    "status": "Checked against PIB releases on 27 Dec 2026."
+  },
+  "cpa2019_s38_7": {
+    "title": "Consumer Protection Act, 2019, Section 38(7): speed of disposal",
+    "summary": "Commissions must try to decide a complaint within three months where no testing of goods is needed, and within five months where testing is needed. Real cases often take longer.",
+    "url": "https://www.indiacode.nic.in",
+    "status": "Partly checked. Confirm against the official text."
+  },
+  "practice_notice": {
+    "title": "Legal notice before filing (common practice, not a legal requirement)",
+    "summary": "The Act does not require you to send a legal notice before filing. Lawyers usually advise one anyway, giving the seller 15 days to reply, because it shows you tried to settle and sometimes ends the dispute.",
+    "url": "",
+    "status": "Common practice. Not a statutory rule."
+  },
+  "cyber_1930": {
+    "title": "Online financial fraud: cyber-crime helpline 1930 and cybercrime.gov.in",
+    "summary": "For fraud that took money from your account or UPI, report at once to your bank and on the National Cyber Crime Reporting Portal or helpline 1930. Quick reporting improves the chance of freezing the money.",
+    "url": "https://cybercrime.gov.in",
+    "status": "Not checked in this project. Confirm the helpline before relying on it."
+  },
+  "model_evidence": {
+    "title": "Rightly evidence-strength score",
+    "summary": "A simple weighted checklist designed for this project: invoice 20, proof of payment 15, seller messages 15, photos or videos 15, advertisement or listing 10, warranty or terms 10, written complaint 10, expert report 5. It shows how complete your paperwork is. It is not a legal test and does not predict the result.",
+    "url": "",
+    "status": "Project design choice."
+  },
+  "model_interest": {
+    "title": "Rightly compensation estimate",
+    "summary": "An illustration only. It adds simple interest at 6% and 12% a year to the refund until an assumed decision date 12 months after today. Commissions decide interest, compensation and costs case by case.",
+    "url": "",
+    "status": "Project assumption. Not a prediction."
+  }
+}
